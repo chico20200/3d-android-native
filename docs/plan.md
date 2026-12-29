@@ -25,5 +25,5 @@
 ## Fase 4 · Documentación y entrega (10 puntos)
 - [x] 4.1 README: ejecución, dependencias, versiones, dificultades y 5 preguntas de reflexión
 - [x] 4.2 Reunir los dos APK (`apk/`) y las capturas (`evidencias/`)
-- [ ] 4.3 Video de máximo 2 minutos y su enlace
-- [ ] 4.4 Repositorio de GitHub con las apps en carpetas independientes
+- [x] 4.3 Video de 1:58: https://youtube.com/shorts/Eu1VO6DNLqg
+- [x] 4.4 Repositorio público con las apps en carpetas independientes: https://github.com/chico20200/3d-android-native

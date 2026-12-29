@@ -9,7 +9,7 @@ Este repositorio contiene dos aplicaciones Android nativas, hechas en Kotlin:
 | [`PrimeraApp/`](PrimeraApp) | Saludo personalizado y segunda pantalla, con Jetpack Compose | [`PrimeraApp-debug.apk`](apk/PrimeraApp-debug.apk) |
 | [`HelloAR/`](HelloAR) | Realidad aumentada con ARCore: coloca un robot con birrete sobre el piso | [`HelloAR-debug.apk`](apk/HelloAR-debug.apk) |
 
-**Video de demostración:** _pendiente de agregar el enlace_
+**Video de demostración:** [ver en YouTube](https://youtube.com/shorts/Eu1VO6DNLqg)
 
 ## Versiones
 
