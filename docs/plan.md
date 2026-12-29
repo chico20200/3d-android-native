@@ -10,14 +10,14 @@
 
 ## Fase 2 · Primera app nativa (25 puntos)
 - [x] 2.1 Crear el proyecto (Empty Activity, Kotlin, Compose): AGP 9.5.3, Gradle 9.6.0, Kotlin 2.2.10
-- [x] 2.2 Nombre ("Academy") e imagen
-- [x] 2.3 Campo de texto, botón y saludo (faltan capturas 06 y 07)
-- [ ] 2.4 Segunda pantalla con navegación
-- [ ] 2.5 Ejecutar en el teléfono y generar el APK de depuración
+- [x] 2.2 Nombre ("Sebastian Chico") e imagen
+- [x] 2.3 Campo de texto, botón y saludo
+- [x] 2.4 Segunda pantalla con navegación: Navigation Compose 2.10.2
+- [x] 2.5 Ejecutar en el teléfono y generar el APK de depuración: `apk/PrimeraApp-debug.apk` (repetir captura 09: debe ser el APK)
 
 ## Fase 3 · Realidad aumentada (25 + 15 puntos)
-- [ ] 3.1 Clonar el repositorio oficial y abrir `samples/hello_ar_kotlin`
-- [ ] 3.2 Sincronizar Gradle y compilar
+- [x] 3.1 Clonar el repositorio oficial y copiar `samples/hello_ar_kotlin` a `HelloAR` (ARCore SDK 1.58.0, commit a56a896)
+- [x] 3.2 Sincronizar Gradle y compilar sin modificaciones: Gradle 9.5.1, AGP 9.3.0 (falta captura 10)
 - [ ] 3.3 Dar permiso de cámara, detectar un plano, colocar el objeto y observar el anclaje
 - [ ] 3.4 Cambiar el modelo 3D y demostrar el cambio
 - [ ] 3.5 Generar el APK

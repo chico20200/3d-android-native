@@ -23,7 +23,7 @@ Mandan sobre todo lo demás. Enunciado: `Taller_01_Android_Nativo_ARCore.pdf`.
 | Riesgo | Plan B |
 | --- | --- |
 | **Ocurrió:** el teléfono no admite ARCore | Emulador x86_64 o un teléfono compatible prestado; si tampoco funciona, documentar diagnóstico, compilación y análisis (el enunciado lo permite) |
-| Hello AR usa un Gradle incompatible con el JDK 25 de Android Studio | Ajustar la versión de Gradle o usar otro JDK |
+| **Descartado:** Hello AR incompatible con el JDK 25 | Usa Gradle 9.5.1 y compila sin cambios |
 | El modelo 3D nuevo no se ve bien | Ajustar escala y textura, o usar un modelo más simple |
 
 ## Pendiente de confirmar

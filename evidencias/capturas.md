@@ -12,10 +12,10 @@ Pega cada captura en esta carpeta con el nombre indicado (`.png` o `.jpg`).
 - [x] `05_configuracion_proyecto`: Project Structure o Gradle JDK (tarea 2.1)
 
 ## Fase 2 · Primera app
-- [ ] `06_app_principal`: nombre, imagen, campo y botón (tarea 2.3)
-- [ ] `07_app_saludo`: resultado de pulsar el botón (tarea 2.3)
-- [ ] `08_app_segunda_pantalla`: segunda pantalla (tarea 2.4)
-- [ ] `09_app_apk`: compilación correcta y APK generado (tarea 2.5)
+- [x] `06_app_principal`: nombre, imagen, campo y botón (tarea 2.3)
+- [x] `07_app_saludo`: resultado de pulsar el botón (tarea 2.3)
+- [x] `08_app_segunda_pantalla`: segunda pantalla (tarea 2.4)
+- [ ] `09_app_apk`: compilación correcta y APK generado (tarea 2.5). **Repetir:** la actual muestra un App Bundle (AAB), no un APK
 
 ## Fase 3 · Realidad aumentada
 - [ ] `10_ar_compilacion`: Hello AR compilado sin errores (tarea 3.2)
