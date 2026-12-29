@@ -1,0 +1,36 @@
+Diagnóstico de Hello AR en el emulador - 2026-12-29
+AVD: Medium Phone API 37.0 (Android 17, x86_64) - ARCore 1.58.263130293
+
+1. Gráficos (RESUELTO)
+   Síntoma: la app se cierra al abrir.
+   Error:   Shader link failed: Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+   Causa:   el emulador dibujaba por software (SwiftShader, OpenGL ES 3.0).
+   Solución: iniciar el emulador con "-gpu host" (AMD Radeon 780M, OpenGL ES 3.1).
+
+2. Cámara (RESUELTO)
+   Síntoma: pantalla negra y "Failed to create AR session: com.google.ar.core.exceptions.FatalException"
+   Error:   getCameraCharacteristics: Unable to retrieve camera characteristics for unknown device 0
+   Causa:   ARCore pide la cámara "0", pero las imágenes de Android 14 (API 34) y posteriores
+            nombran la cámara trasera "10".
+   Probado: API 37 y API 34 (AVD Taller_AR_API_34); las dos fallan igual.
+   Reporte: https://github.com/google-ar/arcore-android-sdk/issues/1647
+
+3. Versión del emulador (evitado usando la 36.4.10)
+   Desde el emulador 36.5.11, la cámara virtual no entrega imágenes a ARCore. El instalado es 37.2.12.
+   Combinación que funcionó en el reporte: imagen API 30 + emulador 36.4.10.
+   Reporte: https://github.com/google-ar/arcore-android-sdk/issues/1788
+
+SOLUCIÓN PROBADA (2026-12-29)
+   AVD Taller_AR_API_30 (Android 11, API 30, x86_64) + Android Emulator 36.4.10 + ARCore 1.58.0.
+   Resultado: cámaras "0" y "1", sesión de RA iniciada y mensaje "Searching for surfaces...".
+   Comando:
+   ANDROID_HOME=~/Android/Sdk ~/Android/emulator-36.4.10/emulator/emulator -avd Taller_AR_API_30 -no-snapshot -gpu host -feature -Vulkan
+
+ANCLAJE: el objeto se movia y desaparecia
+- Sintoma: al mover la camara, el objeto cambiaba de sitio o desaparecia.
+- Registros (logcat): "VIO Tracking state is not tracking", "Feature tracks are less than
+  threshold (6/20)" y "Camera to IMU clock offset exceeds threshold": ARCore reconocia pocos
+  puntos y la camara virtual iba desfasada respecto a los sensores simulados.
+- Prueba 1: desplazamiento lateral a 0,2 m/s: el objeto se perdio.
+- Prueba 2: desplazamiento lateral a 0,06 m/s: el objeto siguio en el mismo punto de la alfombra.
+- Conclusion: con el codigo original sin cambios, el anclaje funciona si la camara se mueve despacio.

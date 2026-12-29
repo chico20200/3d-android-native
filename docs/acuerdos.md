@@ -5,7 +5,7 @@ Mandan sobre todo lo demás. Enunciado: `Taller_01_Android_Nativo_ARCore.pdf`.
 | Decisión | Acuerdo |
 | --- | --- |
 | Objetivo | Configurar Android nativo, crear una primera app en Kotlin y ejecutar una experiencia básica de RA con ARCore |
-| Dónde se ejecuta | Fase 2: teléfono HONOR X5d por USB. Fase 3: emulador x86_64, porque el teléfono no es compatible con ARCore |
+| Dónde se ejecuta | Fase 2: teléfono HONOR X5d por USB. Fase 3: emulador `Taller_AR_API_30` (x86_64), porque el teléfono no es compatible con ARCore |
 | Reparto del trabajo | Claude escribe el código en pasos pequeños y lo explica; el estudiante ejecuta, valida, toma capturas y hace los commits |
 | App de la Fase 2 | Plantilla Empty Activity, Kotlin y Jetpack Compose. Se escribe un nombre, se pulsa el botón y aparece un saludo |
 | Personalización de la Fase 3 | Reemplazar el modelo 3D de Hello AR por otro (.obj con su textura) |

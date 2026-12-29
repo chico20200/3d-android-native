@@ -15,11 +15,15 @@ Pega cada captura en esta carpeta con el nombre indicado (`.png` o `.jpg`).
 - [x] `06_app_principal`: nombre, imagen, campo y botón (tarea 2.3)
 - [x] `07_app_saludo`: resultado de pulsar el botón (tarea 2.3)
 - [x] `08_app_segunda_pantalla`: segunda pantalla (tarea 2.4)
-- [ ] `09_app_apk`: compilación correcta y APK generado (tarea 2.5). **Repetir:** la actual muestra un App Bundle (AAB), no un APK
+- [x] `09_app_apk`: compilación correcta y APK generado (tarea 2.5)
 
 ## Fase 3 · Realidad aumentada
-- [ ] `10_ar_compilacion`: Hello AR compilado sin errores (tarea 3.2)
-- [ ] `11_ar_plano_detectado`: plano detectado (tarea 3.3)
-- [ ] `12_ar_objeto_original`: modelo original colocado (tarea 3.3)
-- [ ] `13_ar_objeto_otro_angulo`: el mismo objeto desde otro ángulo, para mostrar el anclaje (tarea 3.3)
+- [x] `10_ar_compilacion`: Hello AR compilado sin errores (tarea 3.2)
+- [x] `10b_ar_emulador_aviso_ram`: extra, aviso de memoria en el primer emulador, Android 17 (dificultades)
+- [x] `10c_ar_camara_virtual`: extra, la cámara muestra la sala virtual (tarea 3.3)
+- [x] `10d_ar_buscando_superficies`: extra, ARCore reconoce puntos y busca superficies (tarea 3.3)
+- [x] `11_ar_plano_detectado`: plano detectado (tarea 3.3)
+- [x] `12_ar_objeto_original`: modelo original colocado (tarea 3.3)
+- [x] `13_ar_objeto_otro_angulo`: el mismo objeto desde otro ángulo, para mostrar el anclaje; tomada durante un recorrido automático de la cámara (tarea 3.3)
+- [x] `13b_ar_objeto_angulo_inicial`: el objeto en la posición inicial, para comparar con la 13; mismo recorrido automático (tarea 3.3)
 - [ ] `14_ar_modelo_nuevo`: modelo 3D personalizado (tarea 3.4)

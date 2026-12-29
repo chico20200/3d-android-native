@@ -13,12 +13,12 @@
 - [x] 2.2 Nombre ("Sebastian Chico") e imagen
 - [x] 2.3 Campo de texto, botón y saludo
 - [x] 2.4 Segunda pantalla con navegación: Navigation Compose 2.10.2
-- [x] 2.5 Ejecutar en el teléfono y generar el APK de depuración: `apk/PrimeraApp-debug.apk` (repetir captura 09: debe ser el APK)
+- [x] 2.5 Ejecutar en el teléfono y generar el APK de depuración: `apk/PrimeraApp-debug.apk`
 
 ## Fase 3 · Realidad aumentada (25 + 15 puntos)
 - [x] 3.1 Clonar el repositorio oficial y copiar `samples/hello_ar_kotlin` a `HelloAR` (ARCore SDK 1.58.0, commit a56a896)
-- [x] 3.2 Sincronizar Gradle y compilar sin modificaciones: Gradle 9.5.1, AGP 9.3.0 (falta captura 10)
-- [ ] 3.3 Dar permiso de cámara, detectar un plano, colocar el objeto y observar el anclaje
+- [x] 3.2 Sincronizar Gradle y compilar sin modificaciones: Gradle 9.5.1, AGP 9.3.0
+- [x] 3.3 Permiso de cámara, plano detectado, objeto colocado y anclaje observado, en `Taller_AR_API_30` con el emulador 36.4.10 (`evidencias/diagnostico_emulador.txt`)
 - [ ] 3.4 Cambiar el modelo 3D y demostrar el cambio
 - [ ] 3.5 Generar el APK
 
