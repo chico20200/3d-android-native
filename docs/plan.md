@@ -19,11 +19,11 @@
 - [x] 3.1 Clonar el repositorio oficial y copiar `samples/hello_ar_kotlin` a `HelloAR` (ARCore SDK 1.58.0, commit a56a896)
 - [x] 3.2 Sincronizar Gradle y compilar sin modificaciones: Gradle 9.5.1, AGP 9.3.0
 - [x] 3.3 Permiso de cámara, plano detectado, objeto colocado y anclaje observado, en `Taller_AR_API_30` con el emulador 36.4.10 (`evidencias/diagnostico_emulador.txt`)
-- [ ] 3.4 Cambiar el modelo 3D y demostrar el cambio
-- [ ] 3.5 Generar el APK
+- [x] 3.4 Cambiar el modelo 3D y demostrar el cambio: robot con birrete (`HelloAR/herramientas/crear_robot.py`), captura 14
+- [x] 3.5 Generar el APK: `apk/HelloAR-debug.apk`
 
 ## Fase 4 · Documentación y entrega (10 puntos)
 - [ ] 4.1 README: ejecución, dependencias, versiones, dificultades y 5 preguntas de reflexión
-- [ ] 4.2 Reunir los dos APK y las capturas
+- [x] 4.2 Reunir los dos APK (`apk/`) y las capturas (`evidencias/`)
 - [ ] 4.3 Video de máximo 2 minutos y su enlace
 - [ ] 4.4 Repositorio de GitHub con las apps en carpetas independientes

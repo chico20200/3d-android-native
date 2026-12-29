@@ -26,4 +26,4 @@ Pega cada captura en esta carpeta con el nombre indicado (`.png` o `.jpg`).
 - [x] `12_ar_objeto_original`: modelo original colocado (tarea 3.3)
 - [x] `13_ar_objeto_otro_angulo`: el mismo objeto desde otro ángulo, para mostrar el anclaje; tomada durante un recorrido automático de la cámara (tarea 3.3)
 - [x] `13b_ar_objeto_angulo_inicial`: el objeto en la posición inicial, para comparar con la 13; mismo recorrido automático (tarea 3.3)
-- [ ] `14_ar_modelo_nuevo`: modelo 3D personalizado (tarea 3.4)
+- [x] `14_ar_modelo_nuevo`: modelo 3D personalizado, robot con birrete; tomada durante un recorrido automático de la cámara (tarea 3.4)
