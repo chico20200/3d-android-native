@@ -23,7 +23,7 @@
 - [x] 3.5 Generar el APK: `apk/HelloAR-debug.apk`
 
 ## Fase 4 · Documentación y entrega (10 puntos)
-- [ ] 4.1 README: ejecución, dependencias, versiones, dificultades y 5 preguntas de reflexión
+- [x] 4.1 README: ejecución, dependencias, versiones, dificultades y 5 preguntas de reflexión
 - [x] 4.2 Reunir los dos APK (`apk/`) y las capturas (`evidencias/`)
 - [ ] 4.3 Video de máximo 2 minutos y su enlace
 - [ ] 4.4 Repositorio de GitHub con las apps en carpetas independientes
