@@ -1,0 +1,21 @@
+Diagnóstico de ARCore - 2026-12-29 12:58
+(salida de adb; número de serie omitido)
+
+ro.config.marketing_name = HONOR X5d
+ro.product.model = NAA-LX3
+ro.build.version.release = 15
+ro.build.version.sdk = 35
+ro.product.cpu.abilist = arm64-v8a
+
+$ adb shell pm list features | grep sensor
+feature:android.hardware.camera.capability.manual_sensor
+feature:android.hardware.sensor.accelerometer
+feature:android.hardware.sensor.light
+feature:android.hardware.sensor.proximity
+feature:android.hardware.sensor.stepcounter
+
+$ adb shell pm list packages com.google.ar.core
+(sin resultados: Servicios de Google Play para RA no está instalado)
+
+Lista oficial (https://developers.google.com/ar/devices): HONOR X5d / NAA-LX3 no aparece.
+Conclusión: el teléfono no figura como compatible y no declara giroscopio.

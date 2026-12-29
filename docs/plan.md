@@ -1,0 +1,29 @@
+# Plan: Taller 01
+
+`[x]` = hecho y verificado. Capturas: `evidencias/capturas.md`.
+
+## Fase 1 · Entorno (25 puntos)
+- [x] 1.1 Revisar herramientas (Android Studio 2026.2.3, SDK 34 a 37, Build Tools 34 a 36, ADB 37.0.1, JDK 25)
+- [x] 1.2 Conectar el teléfono con depuración USB (HONOR X5d, Android 15, API 35)
+- [x] 1.3 Comprobar compatibilidad de ARCore: el teléfono NO figura como compatible (`evidencias/diagnostico_arcore.txt`)
+- [x] 1.4 Capturas del entorno
+
+## Fase 2 · Primera app nativa (25 puntos)
+- [x] 2.1 Crear el proyecto (Empty Activity, Kotlin, Compose): AGP 9.5.3, Gradle 9.6.0, Kotlin 2.2.10
+- [x] 2.2 Nombre ("Academy") e imagen
+- [x] 2.3 Campo de texto, botón y saludo (faltan capturas 06 y 07)
+- [ ] 2.4 Segunda pantalla con navegación
+- [ ] 2.5 Ejecutar en el teléfono y generar el APK de depuración
+
+## Fase 3 · Realidad aumentada (25 + 15 puntos)
+- [ ] 3.1 Clonar el repositorio oficial y abrir `samples/hello_ar_kotlin`
+- [ ] 3.2 Sincronizar Gradle y compilar
+- [ ] 3.3 Dar permiso de cámara, detectar un plano, colocar el objeto y observar el anclaje
+- [ ] 3.4 Cambiar el modelo 3D y demostrar el cambio
+- [ ] 3.5 Generar el APK
+
+## Fase 4 · Documentación y entrega (10 puntos)
+- [ ] 4.1 README: ejecución, dependencias, versiones, dificultades y 5 preguntas de reflexión
+- [ ] 4.2 Reunir los dos APK y las capturas
+- [ ] 4.3 Video de máximo 2 minutos y su enlace
+- [ ] 4.4 Repositorio de GitHub con las apps en carpetas independientes

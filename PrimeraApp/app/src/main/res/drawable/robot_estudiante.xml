@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dibujo vectorial: robot con birrete -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Fondo -->
+    <path android:fillColor="#D7ECFF" android:pathData="M100,0 A100,100 0 1,1 100,200 A100,100 0 1,1 100,0 Z" />
+    <!-- Brazos -->
+    <path android:strokeColor="#2E9E5B" android:strokeWidth="14" android:strokeLineCap="round" android:pathData="M54,132 L54,158 M146,132 L146,158" />
+    <!-- Cuerpo -->
+    <path android:fillColor="#3DBE72" android:pathData="M68,122 H132 V162 Q132,174 120,174 H80 Q68,174 68,162 Z" />
+    <!-- Cabeza -->
+    <path android:fillColor="#3DBE72" android:pathData="M64,114 V96 A36,34 0 0,1 136,96 V114 Z" />
+    <!-- Ojos -->
+    <path android:fillColor="#FFFFFF" android:pathData="M85,87 a6,6 0 1,1 0,12 a6,6 0 1,1 0,-12 Z M115,87 a6,6 0 1,1 0,12 a6,6 0 1,1 0,-12 Z" />
+    <!-- Sonrisa -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M90,104 Q100,110 110,104" />
+    <!-- Birrete -->
+    <path android:fillColor="#263A5E" android:pathData="M74,56 H126 V74 Q100,64 74,74 Z" />
+    <path android:fillColor="#1B2A47" android:pathData="M100,30 L156,52 L100,74 L44,52 Z" />
+    <!-- Borla -->
+    <path android:strokeColor="#F5B942" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M100,52 L146,60 V84" />
+    <path android:fillColor="#F5B942" android:pathData="M141,82 H151 L153,96 H139 Z" />
+</vector>
